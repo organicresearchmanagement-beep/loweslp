@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$750 Rewards Program</title>
+    <link rel="icon" href="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/lowes_companies_inc_logo1384_9180jpg-removebg-preview-kHRi70X8zHVTR75JHhHy5nkD3BXoKJ.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/lowes_companies_inc_logo1384_9180jpg-removebg-preview-kHRi70X8zHVTR75JHhHy5nkD3BXoKJ.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white">
+    <div id="app" class="min-h-screen bg-white">
+        <div class="mx-auto max-w-sm">
+            <!-- Question 1 Screen -->
+            <div id="question1" class="flex flex-col items-center justify-start px-6 py-8 min-h-screen">
+                <!-- Logo -->
+                <div class="mb-8 mt-4">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/lowes_companies_inc_logo1384_9180jpg-removebg-preview-kHRi70X8zHVTR75JHhHy5nkD3BXoKJ.png" alt="Lowe's Logo" width="120" height="80">
+                </div>
+
+                <!-- Question Label -->
+                <div class="text-center mb-6">
+                    <p class="text-sm font-medium text-[#004990]">
+                        Answer question 1 of 2:
+                    </p>
+                </div>
+
+                <!-- Heading -->
+                <h1 class="text-3xl font-bold text-black text-center mb-8">
+                    How often do you go grocery shopping?
+                </h1>
+
+                <!-- Answer Buttons -->
+                <div class="w-full space-y-4 mb-8">
+                    <button onclick="handleQuestion1('Daily')" class="w-full bg-[#1a1a1a] text-white font-bold py-5 px-6 rounded-full text-lg hover:bg-black transition-colors">
+                        Daily
+                    </button>
+                    <button onclick="handleQuestion1('Once a week')" class="w-full bg-[#1a1a1a] text-white font-bold py-5 px-6 rounded-full text-lg hover:bg-black transition-colors">
+                        Once a week
+                    </button>
+                    <button onclick="handleQuestion1('Every 2–3 weeks')" class="w-full bg-[#1a1a1a] text-white font-bold py-5 px-6 rounded-full text-lg hover:bg-black transition-colors">
+                        Every 2–3 weeks
+                    </button>
+                    <button onclick="handleQuestion1('Once a month')" class="w-full bg-[#1a1a1a] text-white font-bold py-5 px-6 rounded-full text-lg hover:bg-black transition-colors">
+                        Once a month
+                    </button>
+                </div>
+            </div>
+
+            <!-- Question 2 Screen -->
+            <div id="question2" class="hidden flex flex-col items-center justify-start px-6 py-8 min-h-screen">
+                <!-- Logo -->
+                <div class="mb-8 mt-4">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/lowes_companies_inc_logo1384_9180jpg-removebg-preview-kHRi70X8zHVTR75JHhHy5nkD3BXoKJ.png" alt="Lowe's Logo" width="120" height="80">
+                </div>
+
+                <!-- Question Label -->
+                <div class="text-center mb-6">
+                    <p class="text-sm font-medium text-[#004990]">
+                        Answer question 2 of 2:
+                    </p>
+                </div>
+
+                <!-- Heading -->
+                <h1 class="text-3xl font-bold text-black text-center mb-8">
+                    Do you use promo codes at Lowe's?
+                </h1>
+
+                <!-- Answer Buttons -->
+                <div class="w-full space-y-4 mb-8">
+                    <button onclick="handleQuestion2('Yes')" class="w-full bg-[#1a1a1a] text-white font-bold py-5 px-6 rounded-full text-lg hover:bg-black transition-colors">
+                        Yes
+                    </button>
+                    <button onclick="handleQuestion2('No')" class="w-full bg-[#1a1a1a] text-white font-bold py-5 px-6 rounded-full text-lg hover:bg-black transition-colors">
+                        No
+                    </button>
+                </div>
+            </div>
+
+            <!-- Reward Screen -->
+            <div id="reward" class="hidden pb-32">
+                <!-- Header Section -->
+                <div class="px-6 py-8">
+                    <!-- Logo -->
+                    <div class="flex justify-center mb-8">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/lowes_companies_inc_logo1384_9180jpg-removebg-preview-kHRi70X8zHVTR75JHhHy5nkD3BXoKJ.png" alt="Lowe's Logo" width="120" height="80">
+                    </div>
+
+                    <!-- Dollar Amount -->
+                    <h1 class="text-6xl font-black text-black text-center mb-2">
+                        $750
+                    </h1>
+
+                    <!-- Rewards Program -->
+                    <p class="text-3xl font-bold italic text-[#004990] text-center mb-4">
+                        Rewards Program
+                    </p>
+
+                    <!-- Subtext -->
+                    <p class="text-center text-gray-600 text-sm mb-8">
+                        Complete the following steps to claim the $750 promo code
+                    </p>
+
+                    <!-- Steps -->
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center gap-4 bg-[#f0f0f0] rounded-full px-6 py-5">
+                            <div class="flex-shrink-0 w-10 h-10 bg-[#1a1a1a] text-white rounded-full flex items-center justify-center font-bold">
+                                1
+                            </div>
+                            <span class="text-black font-medium text-sm">
+                                Click the button below
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-4 bg-[#f0f0f0] rounded-full px-6 py-5">
+                            <div class="flex-shrink-0 w-10 h-10 bg-[#1a1a1a] text-white rounded-full flex items-center justify-center font-bold">
+                                2
+                            </div>
+                            <span class="text-black font-medium text-sm">
+                                Enter a valid email and basic information
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-4 bg-[#f0f0f0] rounded-full px-6 py-5">
+                            <div class="flex-shrink-0 w-10 h-10 bg-[#1a1a1a] text-white rounded-full flex items-center justify-center font-bold">
+                                3
+                            </div>
+                            <span class="text-black font-medium text-sm">
+                                Complete 4–6 promotional deals
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-4 bg-[#f0f0f0] rounded-full px-6 py-5">
+                            <div class="flex-shrink-0 w-10 h-10 bg-[#1a1a1a] text-white rounded-full flex items-center justify-center font-bold">
+                                4
+                            </div>
+                            <span class="text-black font-medium text-sm">
+                                Check your email and claim your reward!
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <a href="https://giftclick.org/aff_c?offer_id=3615&aff_id=40462" target="_blank" rel="noopener noreferrer" class="block w-full bg-[#004990] text-white font-bold text-center py-4 px-6 rounded-full text-lg hover:bg-[#003770] transition-colors mb-8">
+                        CLAIM NOW
+                    </a>
+
+                    <!-- Availability Notice -->
+                    <p class="text-center text-gray-600 text-sm mb-8">
+                        Offer only available in United States, United Kingdom, Canada and Australia.
+                    </p>
+                </div>
+
+                <!-- FAQ Section -->
+                <div class="px-6 pt-8">
+                    <!-- FAQ Heading -->
+                    <h2 class="text-2xl font-bold italic text-black mb-6">
+                        Frequently Asked Questions
+                    </h2>
+
+                    <!-- FAQ Items -->
+                    <div class="space-y-3 pb-12">
+                        <div class="bg-[#f0f0f0] rounded-2xl">
+                            <button onclick="toggleFAQ(0)" class="w-full flex items-center justify-between px-6 py-4 hover:bg-[#e5e5e5] transition-colors rounded-2xl">
+                                <span class="font-bold text-black text-left">How long do the deals take?</span>
+                                <svg class="flex-shrink-0 text-black transition-transform faq-chevron-0" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </button>
+                            <div id="faq-answer-0" class="hidden px-6 pb-4 text-gray-700 text-sm">
+                                Most deals can be completed in 5-15 minutes. The time varies depending on the specific promotional offer.
+                            </div>
+                        </div>
+
+                        <div class="bg-[#f0f0f0] rounded-2xl">
+                            <button onclick="toggleFAQ(1)" class="w-full flex items-center justify-between px-6 py-4 hover:bg-[#e5e5e5] transition-colors rounded-2xl">
+                                <span class="font-bold text-black text-left">What are deals?</span>
+                                <svg class="flex-shrink-0 text-black transition-transform faq-chevron-1" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </button>
+                            <div id="faq-answer-1" class="hidden px-6 pb-4 text-gray-700 text-sm">
+                                Deals are promotional tasks that you complete to earn points toward your $750 promo code reward.
+                            </div>
+                        </div>
+
+                        <div class="bg-[#f0f0f0] rounded-2xl">
+                            <button onclick="toggleFAQ(2)" class="w-full flex items-center justify-between px-6 py-4 hover:bg-[#e5e5e5] transition-colors rounded-2xl">
+                                <span class="font-bold text-black text-left">How many deals do I have to do?</span>
+                                <svg class="flex-shrink-0 text-black transition-transform faq-chevron-2" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </button>
+                            <div id="faq-answer-2" class="hidden px-6 pb-4 text-gray-700 text-sm">
+                                You need to complete 4–6 promotional deals to qualify for the $750 promo code.
+                            </div>
+                        </div>
+
+                        <div class="bg-[#f0f0f0] rounded-2xl">
+                            <button onclick="toggleFAQ(3)" class="w-full flex items-center justify-between px-6 py-4 hover:bg-[#e5e5e5] transition-colors rounded-2xl">
+                                <span class="font-bold text-black text-left">When will I receive my reward?</span>
+                                <svg class="flex-shrink-0 text-black transition-transform faq-chevron-3" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </button>
+                            <div id="faq-answer-3" class="hidden px-6 pb-4 text-gray-700 text-sm">
+                                After completing all deals and verification, you will receive your promo code via email within 7-10 business days.
+                            </div>
+                        </div>
+
+                        <div class="bg-[#f0f0f0] rounded-2xl">
+                            <button onclick="toggleFAQ(4)" class="w-full flex items-center justify-between px-6 py-4 hover:bg-[#e5e5e5] transition-colors rounded-2xl">
+                                <span class="font-bold text-black text-left">Is this offer legitimate?</span>
+                                <svg class="flex-shrink-0 text-black transition-transform faq-chevron-4" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </button>
+                            <div id="faq-answer-4" class="hidden px-6 pb-4 text-gray-700 text-sm">
+                                Yes, this is a legitimate Lowe's rewards program. We are an authorized partner of Lowe's Companies, Inc.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="text-center py-8 border-t border-gray-200">
+                        <div class="flex justify-center gap-6 mb-4">
+                            <a href="#" class="text-[#004990] font-semibold text-sm hover:underline">
+                                Terms & Conditions
+                            </a>
+                            <span class="text-gray-400">|</span>
+                            <a href="#" class="text-[#004990] font-semibold text-sm hover:underline">
+                                Privacy Policy
+                            </a>
+                        </div>
+                        <p class="text-gray-500 text-xs">
+                            © 2026 All rights reserved. This site is not affiliated with Lowe's Companies, Inc.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let openFAQ = null;
+
+        function handleQuestion1(answer) {
+            document.getElementById('question1').classList.add('hidden');
+            document.getElementById('question2').classList.remove('hidden');
+        }
+
+        function handleQuestion2(answer) {
+            document.getElementById('question2').classList.add('hidden');
+            document.getElementById('reward').classList.remove('hidden');
+        }
+
+        function toggleFAQ(index) {
+            const answer = document.getElementById(`faq-answer-${index}`);
+            const chevron = document.querySelector(`.faq-chevron-${index}`);
+            
+            if (openFAQ === index) {
+                answer.classList.add('hidden');
+                chevron.style.transform = 'rotate(0deg)';
+                openFAQ = null;
+            } else {
+                if (openFAQ !== null) {
+                    const prevAnswer = document.getElementById(`faq-answer-${openFAQ}`);
+                    const prevChevron = document.querySelector(`.faq-chevron-${openFAQ}`);
+                    prevAnswer.classList.add('hidden');
+                    prevChevron.style.transform = 'rotate(0deg)';
+                }
+                answer.classList.remove('hidden');
+                chevron.style.transform = 'rotate(180deg)';
+                openFAQ = index;
+            }
+        }
+    </script>
+</body>
+</html>
